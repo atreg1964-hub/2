@@ -1,0 +1,1777 @@
+<!doctype html>
+<html lang="ru-RU" prefix="og: http://ogp.me/ns#">
+<head>
+
+<title>Продажа новых, б/у и контрактных АКПП в Москве</title>
+<meta name="description" content="Компания «АКПП-Центр» осуществляет продажу новых, восстановленных и контрактных АКПП в Москве по доступным ценам.">
+<meta name="keywords" content="">
+<link rel="canonical" href="https://akppcenter.com/sale-akpp" />
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<base href="https://akppcenter.com/">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="apple-touch-icon" sizes="57x57" href="/favicon/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/favicon/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/favicon/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/favicon/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/favicon/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/favicon/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/favicon/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/favicon/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+<link rel="manifest" href="/favicon/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/favicon/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+
+
+<meta property="og:locale" content="ru_RU">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="АКПП-Центр">
+<meta property="og:title" content="Продажа новых, б/у и контрактных АКПП в Москве">
+<meta property="og:description" content="Компания «АКПП-Центр» осуществляет продажу новых, восстановленных и контрактных АКПП в Москве по доступным ценам.">
+<meta property="og:url" content="sale-akpp">
+
+
+<meta property="og:image" content="https://akppcenter.com/assets/img/banner-OG.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-v4-rtl@4.6.2-1/dist/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="/assets/css/default.css?v=">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.0.5/swiper-bundle.min.css" media="print" onload="this.media='all'">
+<noscript>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.0.5/swiper-bundle.min.css">
+</noscript>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/datatables.net-dt@1.10.21/css/jquery.dataTables.min.css" media="print" onload="this.media='all'">
+<noscript>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/datatables.net-dt@1.10.21/css/jquery.dataTables.min.css">
+</noscript>
+
+<link rel="stylesheet" href="/assets/css/intlTelInput.min.css" media="print" onload="this.media='all'">
+<noscript>
+<link rel="stylesheet" href="/assets/css/intlTelInput.min.css">
+</noscript>
+
+
+<script type="text/javascript" async src="https://widget.novofon.ru/novofon.js?k=euwIw1DNDg6P993UKhQEQBNMAq2uKmvM"></script>
+
+<link rel="stylesheet" href="/assets/components/ajaxform/css/default.css" type="text/css" />
+</head>
+
+<body>
+<header id="header" class="header">
+<div class="header-top">
+<div class="container">
+<div class="row align-items-center">
+<div class="col col-md-3">
+<b><span class="btn btn-link" data-toggle="modal" data-target="#Cities">Москва</span></b>
+
+<div class="modal fade popupform" id="Cities" role="dialog">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content">
+<div><span data-dismiss="modal" class="close"><span aria-hidden="true">×</span></span></div>
+<div class="modal-title text-center">ВЫБРАТЬ ГОРОД</div>
+<div class="modal-body">
+<div>
+<input type="text" placeholder="Поиск по городу" class="form-control sd-city-input">
+</div>
+<br>
+<ul>
+<li class="sd-city-item">
+<a href="//ekb.akppcenter.com/sale-akpp" rel="nofollow" class="">Екатеринбург</a>
+</li>
+<li class="sd-city-item">
+<a href="//kzn.akppcenter.com/sale-akpp" rel="nofollow" class="">Казань</a>
+</li>
+<li class="sd-city-item">
+<a href="//kdr.akppcenter.com/sale-akpp" rel="nofollow" class="">Краснодар</a>
+</li>
+<li class="sd-city-item">
+<a href="//minsk.akppcenter.com/sale-akpp" rel="nofollow" class="">Минск</a>
+</li>
+<li class="sd-city-item">
+<a href="//akppcenter.com/sale-akpp" rel="nofollow" class="active">Москва</a>
+</li>
+<li class="sd-city-item">
+<a href="//nnov.akppcenter.com/sale-akpp" rel="nofollow" class="">Нижний-Новгород</a>
+</li>
+<li class="sd-city-item">
+<a href="//rzhev.akppcenter.com/sale-akpp" rel="nofollow" class="">Ржев</a>
+</li>
+<li class="sd-city-item">
+<a href="//samara.akppcenter.com/sale-akpp" rel="nofollow" class="">Самара</a>
+</li>
+<li class="sd-city-item">
+<a href="//spb.akppcenter.com/sale-akpp" rel="nofollow" class="">Санкт-Петербург</a>
+</li>
+<li class="sd-city-item">
+<a href="//sar.akppcenter.com/sale-akpp" rel="nofollow" class="">Саратов</a>
+</li>
+<li class="sd-city-item">
+<a href="//sochi.akppcenter.com/sale-akpp" rel="nofollow" class="">Сочи</a>
+</li>
+<li class="sd-city-item">
+<a href="//tver.akppcenter.com/sale-akpp" rel="nofollow" class="">Тверь</a>
+</li>
+<li class="sd-city-item">
+<a href="//ufa.akppcenter.com/sale-akpp" rel="nofollow" class="">Уфа</a>
+</li>
+<li class="sd-city-item">
+<a href="//himki.akppcenter.com/sale-akpp" rel="nofollow" class="">Химки</a>
+</li>
+<li class="sd-city-item">
+<a href="//chel.akppcenter.com/sale-akpp" rel="nofollow" class="">Челябинск</a>
+</li>
+</ul>
+<div class="d-flex mt-4 mb-4">
+<ul class="social_icon d-inline-block list-unstyled m-auto">
+<li class="float-left"><a aria-label="Phone" href="tel:+7 (499) 113-38-36" rel="noreferrer" class="rotate-i"><i aria-hidden="true" class="fa fa-phone"></i></a></li>
+<li class="float-left"><a aria-label="WhatsApp" target="_blank" href="https://api.whatsapp.com/send?phone=79956813841" rel="noreferrer" class="rotate-i"><i class="fa fa-whatsapp"></i></a></li>
+<li class="float-left"><a target="_blank" aria-label="Telegram" href="https://t.me/jhon1743" rel="noreferrer" class="rotate-i"><i aria-hidden="true" class="fa fa-paper-plane"></i></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+<div class="col col-md-5">
+<div class="row header-top-social d-flex list-inline float-right">
+<div class="col"><a onclick="ym(66463885,'reachGoal','messengers'); _tmr.push({ type: 'reachGoal', id: 3491939, goal: 'messengers'});" href="https://t.me/jhon1743"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" title="Telegram" data-src="/webp/assets/img/Telegram.png.webp"></a></div>
+<div class="col"><a onclick="ym(66463885,'reachGoal','messengers'); _tmr.push({ type: 'reachGoal', id: 3491939, goal: 'messengers'});" href="https://api.whatsapp.com/send?phone=79956813841"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" title="WhatsApp" data-src="/webp/assets/img/WhatsApp.png.webp"></a></div>
+</div>
+</div>
+
+<div class="col-md-4 d-none d-sm-block">
+<form class="form-inline justify-content-end" action="serch" method="get">
+<fieldset>
+<input class="form-control bg-dark border-0 rounded-pill" type="text" placeholder="Поиск" name="search" id="search" value="" >
+</fieldset>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div class="header-bottom pt-4 pb-4">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-4 col-sm-3">
+
+<a href="/" title="Перейти на главную страницу">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" class="img-fluid logo" data-src="/assets/img/logo.svg" alt="АКПП-Центр, перейти на главную">
+</a>
+
+</div>
+<div class="col justify-content-end">
+<ul class="heder-bottom-infographic d-flex list-inline float-right">
+
+<li class="d-none d-md-none d-lg-block mr-4">
+<i class="fa fa-clock-o"></i>
+<span class="info-first">Пн - Вс 9:00 - 21:00</span><br>
+<span class="info-second">Без выходных</span>
+</li>
+<li>
+<i class="fa fa-mobile"></i>
+<div class="d-inline-block">
+<span class="info-first"><a class="zphone" href="tel:+7 (499) 113-38-36">+7 (499) 113-38-36</a></span><br>
+<span class="info-second d-none d-md-block">Бесплатная консультация</span>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<div id="topmenu" class="">
+<div class="container main-menu">
+<nav id="nav-menu-container">
+<ul class="nav-menu sf-js-enabled sf-arrows"><li><a href="/" >Главная</a></li><li class="menu-has-children"><a href="remont-akpp">Ремонт АКПП</a><ul><li class="menu-has-children"><a href="remont-akpp-hyundai">Hyundai</a><ul><li><a href="remont-akpp-hyundai/solaris" >Hyundai Solaris</a></li><li><a href="remont-akpp-hyundai/accent" >Hyundai Accent</a></li><li><a href="remont-akpp-hyundai/elantra" >Hyundai Elantra</a></li><li><a href="remont-akpp-hyundai/sonata" >Hyundai Sonata</a></li><li><a href="remont-akpp-hyundai/santa-fe" >Hyundai Santa Fe</a></li><li><a href="remont-akpp-hyundai/tucson" >Hyundai Tucson</a></li><li><a href="remont-akpp-hyundai/creta" >Hyundai Creta</a></li><li><a href="remont-akpp-hyundai/matrix" >Hyundai Matrix</a></li><li><a href="remont-akpp-hyundai/i10" >Hyundai I10</a></li><li><a href="remont-akpp-hyundai/i20" >Hyundai I20</a></li><li><a href="remont-akpp-hyundai/i30" >Hyundai I30</a></li><li><a href="remont-akpp-hyundai/ix35" >Hyundai IX35</a></li><li><a href="remont-akpp-hyundai/getz" >Hyundai Getz</a></li><li><a href="remont-akpp-hyundai/genesis" >Hyundai Genesis</a></li><li><a href="remont-akpp-hyundai/i40" >Hyundai I40</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-ford">Ford</a><ul><li><a href="remont-akpp-ford/fokus" >Ford Focus</a></li><li><a href="remont-akpp-ford/mondeo" >Ford Mondeo</a></li><li><a href="remont-akpp-ford/kuga" >Ford Kuga</a></li><li><a href="remont-akpp-ford/fiesta" >Ford Fiesta</a></li><li><a href="remont-akpp-ford/escape" >Ford Escape</a></li><li><a href="remont-akpp-ford/fusion" >Ford Fusion</a></li><li><a href="remont-akpp-ford/galaxy" >Ford Galaxy</a></li><li><a href="remont-akpp-ford/ranger" >Ford Ranger</a></li><li><a href="remont-akpp-ford/c-max" >Ford C-Max</a></li><li><a href="remont-akpp-ford/explorer" >Ford Explorer</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-renault">Renault</a><ul><li><a href="remont-akpp-renault/kaptur" >Renault Kaptur</a></li><li><a href="remont-akpp-renault/logan" >Renault Logan</a></li><li><a href="remont-akpp-renault/koleos" >Renault Koleos</a></li><li><a href="remont-akpp-renault/megane" >Renault Megane</a></li><li><a href="remont-akpp-renault/clio" >Renault Clio</a></li><li><a href="remont-akpp-renault/laguna" >Renault Laguna</a></li><li><a href="remont-akpp-renault/scenic" >Renault Scenic</a></li><li><a href="remont-akpp-renault/symbol" >Renault Symbol</a></li><li><a href="remont-akpp-renault/renault-duster" >Renault Duster</a></li><li><a href="remont-akpp-renault/sandero" >Renault Sandero</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-peugeot">Peugeot</a><ul><li><a href="remont-akpp-peugeot/107" >Peugeot 107</a></li><li><a href="remont-akpp-peugeot/206" >Peugeot 206</a></li><li><a href="remont-akpp-peugeot/207" >Peugeot 207</a></li><li><a href="remont-akpp-peugeot/308" >Peugeot 308</a></li><li><a href="remont-akpp-peugeot/3008" >Peugeot 3008</a></li><li><a href="remont-akpp-peugeot/4007" >Peugeot 4007</a></li><li><a href="remont-akpp-peugeot/407" >Peugeot 407</a></li><li><a href="remont-akpp-peugeot/partner" >Peugeot Partner</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-ssangyong">СаньЕнг</a><ul><li><a href="remont-akpp-ssangyong/actyon" >SsangYong Actyon</a></li><li><a href="remont-akpp-ssangyong/rexton" >SsangYong Rexton</a></li><li><a href="remont-akpp-ssangyong/kyron" >SsangYong Kyron</a></li><li><a href="remont-akpp-ssangyong/korando" >SsangYong Korando</a></li><li><a href="remont-akpp-ssangyong/musso" >SsangYong Musso</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-skoda">Skoda</a><ul><li><a href="remont-akpp-skoda/rapid" >Skoda Rapid</a></li><li><a href="remont-akpp-skoda/yeti" >Skoda Yeti</a></li><li><a href="remont-akpp-skoda/karoq" >Skoda Karoq</a></li><li><a href="remont-akpp-skoda/kodiaq" >Skoda Kodiaq</a></li><li><a href="remont-akpp-skoda/octavia" >Skoda Octavia</a></li><li><a href="remont-akpp-skoda/superb" >Skoda Superb</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-mitsubishi">Mitsubishi</a><ul><li><a href="remont-akpp-mitsubishi/lancer" >Mitsubishi Lancer</a></li><li><a href="remont-akpp-mitsubishi/outlander" >Mitsubishi Outlander</a></li><li><a href="remont-akpp-mitsubishi/pajero" >Mitsubishi Pajero</a></li><li><a href="remont-akpp-mitsubishi/l200" >Mitsubishi L200</a></li><li><a href="remont-akpp-mitsubishi/cross" >Mitsubishi Cross</a></li><li><a href="remont-akpp-mitsubishi/carisma" >Mitsubishi Carisma</a></li><li><a href="remont-akpp-mitsubishi/asx" >Mitsubishi ASX </a></li><li><a href="remont-akpp-mitsubishi/colt" >Mitsubishi Colt</a></li><li><a href="remont-akpp-mitsubishi/galant" >Mitsubishi Galant</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-opel">Opel</a><ul><li><a href="remont-akpp-opel/opel-astra" >Opel Astra</a></li><li><a href="remont-akpp-opel/mokka" >Opel Mokka</a></li><li><a href="remont-akpp-opel/antara" >Opel Antara</a></li><li><a href="remont-akpp-opel/corsa" >Opel Corsa</a></li><li><a href="remont-akpp-opel/combo" >Opel Combo</a></li><li><a href="remont-akpp-opel/insignia" >Opel Insignia</a></li><li><a href="remont-akpp-opel/meriva" >Opel Meriva</a></li><li><a href="remont-akpp-opel/vectra" >Opel Vectra</a></li><li><a href="remont-akpp-opel/zafira" >Opel Zafira</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-honda">Honda</a><ul><li><a href="remont-akpp-honda/civic" >Honda Civic</a></li><li><a href="remont-akpp-honda/cr-v" >Honda CR-V</a></li><li><a href="remont-akpp-honda/accord" >Honda Accord</a></li><li><a href="remont-akpp-honda/element" >Honda Element</a></li><li><a href="remont-akpp-honda/fit" >Honda Fit</a></li><li><a href="remont-akpp-honda/pilot" >Honda Pilot</a></li><li><a href="remont-akpp-honda/jazz" >Honda Jazz</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-nissan">Nissan</a><ul><li><a href="remont-akpp-nissan/qashqai" >Nissan Qashqai</a></li><li><a href="remont-akpp-nissan/x-trail" >Nissan X-Trail</a></li><li><a href="remont-akpp-nissan/nissan-almera" >Nissan Almera</a></li><li><a href="remont-akpp-nissan/pathfinder" >Nissan Pathfinder</a></li><li><a href="remont-akpp-nissan/teana" >Nissan Teana</a></li><li><a href="remont-akpp-nissan/terrano" >Nissan Terrano</a></li><li><a href="remont-akpp-nissan/murano" >Nissan Murano</a></li><li><a href="remont-akpp-nissan/juke" >Nissan Juke</a></li><li><a href="remont-akpp-nissan/sentra" >Nissan Sentra</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-citroen">Citroen</a><ul><li><a href="remont-akpp-citroen/c3" >Citroen C3</a></li><li><a href="remont-akpp-citroen/c3-picasso" >Citroen C3 Picasso</a></li><li><a href="remont-akpp-citroen/xsara-picasso" >Citroen Xsara Picasso</a></li><li><a href="remont-akpp-citroen/c4" >Citroen C4</a></li><li><a href="remont-akpp-citroen/c5" >Citroen C5</a></li><li><a href="remont-akpp-citroen/c4-picasso" >Citroen C4 Picasso</a></li><li><a href="remont-akpp-citroen/berlingo" >Citroen Berlingo</a></li><li><a href="remont-akpp-citroen/spacetourer" >Citroen SpaceTourer</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-mercedes">Mercedes</a><ul><li><a href="remont-akpp-mercedes/viano" >Mercedes Viano</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-mazda">Mazda</a><ul><li><a href="remont-akpp-mazda/mazda-3" >Mazda 3</a></li><li><a href="remont-akpp-mazda/cx-5" >Mazda CX-5</a></li><li><a href="remont-akpp-mazda/cx-7" >Mazda CX-7</a></li><li><a href="remont-akpp-mazda/mazda-2" >Mazda 2</a></li><li><a href="remont-akpp-mazda/rx-8" >Mazda RX-8</a></li><li><a href="remont-akpp-mazda/cx-9" >Mazda CX-9</a></li><li><a href="remont-akpp-mazda/mazda-5" >Mazda 5</a></li><li><a href="remont-akpp-mazda/mazda-6" >Mazda 6</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-chery">Chery</a><ul><li><a href="remont-akpp-chery/tiggo-4" >Chery Tiggo 4</a></li><li><a href="remont-akpp-chery/tiggo-8" >Chery Tiggo 8</a></li><li><a href="remont-akpp-chery/tiggo-7" >Chery Tiggo 7</a></li><li><a href="remont-akpp-chery/tiggo-11" >Chery Tiggo 11</a></li><li><a href="remont-akpp-chery/arizzo-8" >Chery Arrizo 8</a></li><li><a href="remont-akpp-chery/tiggo-9" >Chery Tiggo 7</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-haval">Haval</a><ul><li><a href="remont-akpp-haval/f7" >Haval F7</a></li><li><a href="remont-akpp-haval/h9" >Haval H9</a></li><li><a href="remont-akpp-haval/h6" >Haval H6</a></li><li><a href="remont-akpp-haval/dargo" >Haval Dargo</a></li><li><a href="remont-akpp-haval/jolion" >Haval Jolion</a></li><li><a href="remont-akpp-haval/h3" >Haval H3</a></li><li><a href="remont-akpp-haval/m6" >Haval M6</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-exeed">Exeed</a><ul><li><a href="remont-akpp-exeed/lx" >Exeed LX</a></li><li><a href="remont-akpp-exeed/txl" >Exeed TXL</a></li><li><a href="remont-akpp-exeed/vx" >Exeed VX</a></li><li><a href="remont-akpp-exeed/rx" >Exeed RX</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-changan">Changan</a><ul><li><a href="remont-akpp-changan/cs35plus" >Changan CS35PLUS</a></li><li><a href="remont-akpp-changan/cs55plus" >Changan CS55PLUS</a></li><li><a href="remont-akpp-changan/eado" >Changan Eado Plus</a></li><li><a href="remont-akpp-changan/lamore" >Changan Lamore</a></li><li><a href="remont-akpp-changan/uni-k" >Changan UNI-K</a></li><li><a href="remont-akpp-changan/uni-t" >Changan UNI-T</a></li><li><a href="remont-akpp-changan/uni-v" >Changan UNI-V</a></li><li><a href="remont-akpp-changan/alsvin" >Changan Alsvin</a></li><li><a href="remont-akpp-changan/cs95" >Changan CS95</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-geely">Geely</a><ul><li><a href="remont-akpp-geely/tugela" >Geely Tugela</a></li><li><a href="remont-akpp-geely/atlas" >Geely Atlas</a></li><li><a href="remont-akpp-geely/coolray" >Geely Coolray</a></li><li><a href="remont-akpp-geely/emgrand" >Geely Emgrand</a></li><li><a href="remont-akpp-geely/mk-cross" >Geely Mk Cross</a></li><li><a href="remont-akpp-geely/okavango" >Geely Okavango</a></li><li><a href="remont-akpp-geely/monjaro" >Geely Monjaro </a></li><li><a href="remont-akpp-geely/preface" >Geely Preface </a></li><li><a href="remont-akpp-geely/cityray" >Geely Cityray </a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-toyota">Toyota</a><ul><li><a href="remont-akpp-toyota/camry" >Toyota Camry</a></li><li><a href="remont-akpp-toyota/avensis" >Toyota Avensis</a></li><li><a href="remont-akpp-toyota/corolla" >Toyota Corolla</a></li><li><a href="remont-akpp-toyota/land-cruiser" >Toyota Land Cruiser</a></li><li><a href="remont-akpp-toyota/auris" >Toyota Auris</a></li><li><a href="remont-akpp-toyota/highlander" >Toyota Highlander</a></li><li><a href="remont-akpp-toyota/yaris" >Toyota Yaris</a></li><li><a href="remont-akpp-toyota/prado" >Toyota Prado</a></li><li><a href="remont-akpp-toyota/rav4" >Toyota RAV4</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-volvo">Volvo</a><ul><li><a href="remont-akpp-volvo/xc90" >Volvo XC90</a></li><li><a href="remont-akpp-volvo/c30" >Volvo C30</a></li><li><a href="remont-akpp-volvo/c70" >Volvo C70</a></li><li><a href="remont-akpp-volvo/s40" >Volvo S40</a></li><li><a href="remont-akpp-volvo/s60" >Volvo S60</a></li><li><a href="remont-akpp-volvo/s80" >Volvo S80</a></li><li><a href="remont-akpp-volvo/s90" >Volvo S90</a></li><li><a href="remont-akpp-volvo/v40" >Volvo V40</a></li><li><a href="remont-akpp-volvo/v50" >Volvo V50</a></li><li><a href="remont-akpp-volvo/v60" >Volvo V60</a></li><li><a href="remont-akpp-volvo/v70" >Volvo V70</a></li><li><a href="remont-akpp-volvo/xs-70" >Volvo XC70</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-audi">Audi</a><ul><li><a href="remont-akpp-audi/a6" >Audi A6</a></li><li><a href="remont-akpp-audi/q5" >Audi Q5</a></li><li><a href="remont-akpp-audi/90" >Audi 90</a></li><li><a href="remont-akpp-audi/a1" >Audi A1</a></li><li><a href="remont-akpp-audi/a7" >Audi A7</a></li><li><a href="remont-akpp-audi/a8" >Audi A8</a></li><li><a href="remont-akpp-audi/q3" >Audi Q3</a></li><li><a href="remont-akpp-audi/a4" >Audi A4</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-jeep">Jeep</a><ul><li><a href="remont-akpp-jeep/grandcherokee" >Grand Cherokee</a></li><li><a href="remont-akpp-jeep/wrangler" >Wrangler</a></li><li><a href="remont-akpp-jeep/wk2" >WK2</a></li><li><a href="remont-akpp-jeep/renegade" >Renegade</a></li><li><a href="remont-akpp-jeep/compass" >Compass</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-kia">KIA</a><ul><li><a href="remont-akpp-kia/ceed" >Kia Ceed</a></li><li><a href="remont-akpp-kia/rio" >KIA Rio</a></li><li><a href="remont-akpp-kia/sportage" >Kia Sportage</a></li><li><a href="remont-akpp-kia/soul" >Kia Soul</a></li><li><a href="remont-akpp-kia/optima" >Kia Optima</a></li><li><a href="remont-akpp-kia/cerato" >Kia Cerato</a></li><li><a href="remont-akpp-kia/picanto" >Kia Picanto</a></li><li><a href="remont-akpp-kia/carnival" >Kia Carnival</a></li><li><a href="remont-akpp-kia/spectra" >Kia Spectra</a></li><li><a href="remont-akpp-kia/sorento" >KIA Sorento</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-volkswagen">Volkswagen</a><ul><li><a href="remont-akpp-volkswagen/polo" >Volkswagen Polo</a></li><li><a href="remont-akpp-volkswagen/golf" >Volkswagen Golf</a></li><li><a href="remont-akpp-volkswagen/caddy" >Volkswagen Caddy</a></li><li><a href="remont-akpp-volkswagen/crafter" >Volkswagen Crafter</a></li><li><a href="remont-akpp-volkswagen/scirocco" >Volkswagen Scirocco</a></li><li><a href="remont-akpp-volkswagen/touareg" >Volkswagen Touareg</a></li><li><a href="remont-akpp-volkswagen/touran" >Volkswagen Touran</a></li><li><a href="remont-akpp-volkswagen/transporter" >Volkswagen Transporter</a></li><li><a href="remont-akpp-volkswagen/jetta" >Volkswagen Jetta</a></li><li><a href="remont-akpp-volkswagen/tiguan" >Volkswagen Tiguan</a></li><li><a href="remont-akpp-volkswagen/passat" >Volkswagen Passat</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-chevrolet">Chevrolet</a><ul><li><a href="remont-akpp-chevrolet/cruze" >Chevrolet Cruze</a></li><li><a href="remont-akpp-chevrolet/cobalt" >Chevrolet Cobalt</a></li><li><a href="remont-akpp-chevrolet/lacetti" >Chevrolet Lacetti</a></li><li><a href="remont-akpp-chevrolet/captiva" >Chevrolet Captiva</a></li><li><a href="remont-akpp-chevrolet/epica" >Chevrolet Epica</a></li><li><a href="remont-akpp-chevrolet/lanos" >Chevrolet Lanos</a></li><li><a href="remont-akpp-chevrolet/spark" >Chevrolet Spark</a></li><li><a href="remont-akpp-chevrolet/tahoe" >Chevrolet Tahoe</a></li><li><a href="remont-akpp-chevrolet/trailblazer" >Chevrolet Trailblazer</a></li><li><a href="remont-akpp-chevrolet/aveo" >Chevrolet Aveo</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-lexus">Lexus</a><ul><li><a href="remont-akpp-lexus/rx350" >Lexus RX350</a></li><li><a href="remont-akpp-lexus/nx" >Lexus NX</a></li><li><a href="remont-akpp-lexus/lx570" >Lexus LX570</a></li><li><a href="remont-akpp-lexus/es350" >Lexus ES350</a></li><li><a href="remont-akpp-lexus/gx460" >Lexus GX460</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-bmw">BMW</a><ul><li><a href="remont-akpp-bmw/e39" >BMW E39</a></li><li><a href="remont-akpp-bmw/e30" >BMW E30</a></li><li><a href="remont-akpp-bmw/x3" >BMW X3</a></li><li><a href="remont-akpp-bmw/e46" >BMW E46</a></li><li><a href="remont-akpp-bmw/e90" >BMW E90</a></li><li><a href="remont-akpp-bmw/e60" >BMW E60</a></li><li><a href="remont-akpp-bmw/e63" >BMW E63</a></li><li><a href="remont-akpp-bmw/e38" >BMW E38</a></li><li><a href="remont-akpp-bmw/e65" >BMW E65</a></li><li><a href="remont-akpp-bmw/x6" >BMW X6</a></li><li><a href="remont-akpp-bmw/x5" >BMW X5</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-omoda">Omoda</a><ul><li><a href="remont-akpp-omoda/c5" >Omoda C5</a></li><li><a href="remont-akpp-omoda/s5" >Omoda S5</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-tank">Tank</a><ul><li><a href="remont-akpp-tank/tank-300" >Tank 300</a></li><li><a href="remont-akpp-tank/tank-500" >Tank 500</a></li><li><a href="remont-akpp-tank/tank-700" >Tank 700</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-gac">GAC</a><ul><li><a href="remont-akpp-gac/gs3" >GAC GS3</a></li><li><a href="remont-akpp-gac/gs8" >GAC GS3</a></li><li><a href="remont-akpp-gac/m8" >GAC GS3</a></li></ul></li><li class="menu-has-children"><a href="remont-akpp-jaecoo">Jaecoo</a><ul><li><a href="remont-akpp-jaecoo/j8" >Jaecoo j8</a></li><li><a href="remont-akpp-jaecoo/j7" >Jaecoo j7</a></li></ul></li></ul></li><li class="menu-has-children"><a href="uslugi">Услуги</a><ul><li class="menu-has-children"><a href="uslugi/remont-variatorov-cvt">Ремонт вариаторов</a><ul><li><a href="uslugi/remont-variatorov-cvt/nissan" >Nissan</a></li><li><a href="uslugi/remont-variatorov-cvt/mitsubishi" >Mitsubishi</a></li><li><a href="uslugi/remont-variatorov-cvt/audi" >Audi</a></li><li><a href="uslugi/remont-variatorov-cvt/honda" >Honda</a></li><li><a href="uslugi/remont-variatorov-cvt/renault" >Renault</a></li><li><a href="uslugi/remont-variatorov-cvt/subaru" >Subaru</a></li><li><a href="uslugi/remont-variatorov-cvt/toyota" >Toyota</a></li><li><a href="uslugi/remont-variatorov-cvt/chery" >Chery</a></li></ul></li><li class="menu-has-children"><a href="uslugi/remont-dsg">Ремонт DSG</a><ul><li><a href="uslugi/remont-dsg/audi" >Audi</a></li><li><a href="uslugi/remont-dsg/volkswagen" >Volkswagen</a></li><li><a href="uslugi/remont-dsg/skoda" >Skoda</a></li><li><a href="uslugi/remont-dsg/seat" >Seat</a></li></ul></li><li class="menu-has-children"><a href="uslugi/remont-gidrobloka">Ремонт гидроблока</a><ul><li><a href="uslugi/remont-gidrobloka/ford" >Ford</a></li><li><a href="uslugi/remont-gidrobloka/nissan" >Nissan</a></li><li><a href="uslugi/remont-gidrobloka/volvo" >Volvo</a></li><li><a href="uslugi/remont-gidrobloka/chevrolet" >Chevrolet</a></li><li><a href="uslugi/remont-gidrobloka/volkswagen" >Volkswagen</a></li><li><a href="uslugi/remont-gidrobloka/toyota" >Toyota</a></li><li><a href="uslugi/remont-gidrobloka/peugeot" >Peugeot</a></li><li><a href="uslugi/remont-gidrobloka/opel" >Opel</a></li><li><a href="uslugi/remont-gidrobloka/mercedes" >Mercedes</a></li><li><a href="uslugi/remont-gidrobloka/infiniti" >Infiniti</a></li><li><a href="uslugi/remont-gidrobloka/bmw" >BMW</a></li><li><a href="uslugi/remont-gidrobloka/audi" >Audi</a></li><li><a href="uslugi/remont-gidrobloka/hyundai" >Hyundai</a></li><li><a href="uslugi/remont-gidrobloka/isuzu" >Isuzu</a></li></ul></li><li class="menu-has-children"><a href="uslugi/remont-gidrotransformatora">Ремонт гидротрансформатора</a><ul><li><a href="uslugi/remont-gidrotransformatora/ford" >Ford</a></li><li><a href="uslugi/remont-gidrotransformatora/nissan" >Nissan</a></li><li><a href="uslugi/remont-gidrotransformatora/volvo" >Volvo</a></li><li><a href="uslugi/remont-gidrotransformatora/chevrolet" >Chevrolet</a></li><li><a href="uslugi/remont-gidrotransformatora/volkswagen" >Volkswagen</a></li><li><a href="uslugi/remont-gidrotransformatora/toyota" >Toyota</a></li><li><a href="uslugi/remont-gidrotransformatora/peugeot" >Peugeot</a></li><li><a href="uslugi/remont-gidrotransformatora/opel" >Opel</a></li><li><a href="uslugi/remont-gidrotransformatora/mercedes" >Mercedes</a></li><li><a href="uslugi/remont-gidrotransformatora/infiniti" >Infiniti</a></li><li><a href="uslugi/remont-gidrotransformatora/bmw" >BMW</a></li><li><a href="uslugi/remont-gidrotransformatora/audi" >Audi</a></li><li><a href="uslugi/remont-gidrotransformatora/hyundai" >Hyundai</a></li><li><a href="uslugi/remont-gidrotransformatora/isuzu" >Isuzu</a></li><li><a href="uslugi/remont-gidrotransformatora/mitsubishi" >Mitsubishi</a></li><li><a href="uslugi/remont-gidrotransformatora/renault" >Renault</a></li><li><a href="uslugi/remont-gidrotransformatora/acura" >Acura</a></li><li><a href="uslugi/remont-gidrotransformatora/jeep" >Jeep</a></li><li><a href="uslugi/remont-gidrotransformatora/lexus" >Lexus</a></li><li><a href="uslugi/remont-gidrotransformatora/mazda" >Mazda</a></li><li><a href="uslugi/remont-gidrotransformatora/ssangyong" >SsangYong</a></li><li><a href="uslugi/remont-gidrotransformatora/subaru" >Subaru</a></li><li><a href="uslugi/remont-gidrotransformatora/suzuki" >Suzuki</a></li><li><a href="uslugi/remont-gidrotransformatora/honda" >Honda</a></li></ul></li><li><a href="uslugi/diagnostika-akpp" >Диагностика АКПП</a></li><li class="menu-has-children"><a href="uslugi/zamena-masla-v-akpp">Замена масла в АКПП</a><ul><li><a href="uslugi/zamena-masla-v-akpp/kia" >Kia</a></li><li><a href="uslugi/zamena-masla-v-akpp/toyota" >Toyota</a></li><li><a href="uslugi/zamena-masla-v-akpp/hyundai" >Hyundai</a></li><li><a href="uslugi/zamena-masla-v-akpp/mazda" >Mazda</a></li><li><a href="uslugi/zamena-masla-v-akpp/nissan" >Nissan</a></li><li><a href="uslugi/zamena-masla-v-akpp/ford" >Ford</a></li><li><a href="uslugi/zamena-masla-v-akpp/volkswagen" >Volkswagen</a></li><li><a href="uslugi/zamena-masla-v-akpp/chevrolet" >Chevrolet</a></li><li><a href="uslugi/zamena-masla-v-akpp/renault" >Renault</a></li><li><a href="uslugi/zamena-masla-v-akpp/skoda" >Skoda</a></li><li><a href="uslugi/zamena-masla-v-akpp/mercedes" >Mercedes</a></li><li><a href="uslugi/zamena-masla-v-akpp/bmw" >Bmw</a></li><li><a href="uslugi/zamena-masla-v-akpp/audi" >Audi</a></li><li><a href="uslugi/zamena-masla-v-akpp/opel" >Opel</a></li><li><a href="uslugi/zamena-masla-v-akpp/honda" >Honda</a></li><li><a href="uslugi/zamena-masla-v-akpp/volvo" >Volvo</a></li><li><a href="uslugi/zamena-masla-v-akpp/suzuki" >Suzuki</a></li><li><a href="uslugi/zamena-masla-v-akpp/mitsubishi" >Mitsubishi</a></li></ul></li></ul></li><li><a href="opredelit-akpp" >Определить АКПП</a></li><li><a href="sale-akpp" >Продажа АКПП</a></li><li><a href="kontaktyi" >Контакты</a></li></ul>
+</nav>
+</div>
+</div>
+
+</header>
+<main>
+<section class="hero-wrap text-center text-white pt-4 pb-4">
+<div class="container">
+<div class="row no-gutters justify-content-center">
+<div class="col-md-9">
+<h1 class="mb-2">Продажа АКПП</h1>
+<nav aria-label="breadcrumb">
+<ul class="breadcrumb justify-content-center" itemscope="" itemtype="http://schema.org/BreadcrumbList" id="breadcrumbs"><li><span class="breadcrumb-item" itemscope="" itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+<a title="Главная" itemprop="item" href="/"><span itemprop="name">Главная</span>
+<meta itemprop="position" content="1">
+</a>
+</span></li><li> > </li><li><span itemscope="" itemprop="itemListElement" itemtype="http://schema.org/ListItem">
+<span itemprop="name">Продажа АКПП</span>
+<meta itemprop="position" content="2">
+<meta itemprop="item" content="https://akppcenter.com/sale-akpp">
+</span></li></ul>
+</nav>
+<div class="separator"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="shop" id="shop">
+<div class="container">
+<div class="row pt-5">
+<div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/09M/AT_VW 09M JVZ-2.jpg.webp" class="card-img-top" alt="АКПП 09G" title="АКПП 09G">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП 09G</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Audi, Volkswagen</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">120 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/4F27E/4f27e-transmission-sale.jpg.webp" class="card-img-top" alt="АКПП 4F27E" title="АКПП 4F27E">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП 4F27E</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Ford, Hongqi, Mazda</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">60 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/5L40/5l40e-transmission-sale.jpg.webp" class="card-img-top" alt="АКПП 5L40" title="АКПП 5L40">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП 5L40</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: BMW, Buick, Cadillac, Holden, Land Rover, Opel, Pontiac, Saturn</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">60 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/6HP21/6HP21E.jpg.webp" class="card-img-top" alt="АКПП 6HP21" title="АКПП 6HP21">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП 6HP21</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: BMW, Audi, Volkswagen</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">80 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/6T30/6T30.jpg.webp" class="card-img-top" alt="АКПП 6T30" title="АКПП 6T30">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП 6T30</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Buick, Chevrolet, Daewoo, Opel, Pontiac, Saab, Saturn</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">60 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/6T40/6t40.jpg.webp" class="card-img-top" alt="АКПП 6T40" title="АКПП 6T40">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП 6T40</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Buick, Chevrolet, Daewoo, Opel, Pontiac, Saab, Saturn</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">90 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/722.6/7226-transmission-sale (1).jpg.webp" class="card-img-top" alt="АКПП 722.6" title="АКПП 722.6">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП 722.6</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Chrysler, Dodge, Jaguar, Jeep, Mercedes</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">85 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/722.9/722.9.jpg.webp" class="card-img-top" alt="АКПП 722.9" title="АКПП 722.9">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП 722.9</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Mercedes, SsangYong</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">90 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/assets/img/shop/A4CF1/A4CF1.jpg" class="card-img-top" alt="АКПП A4CF1" title="АКПП A4CF1">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП A4CF1</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Hyundai, Kia</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">65 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/A6GF1/A6GF1.jpg.webp" class="card-img-top" alt="АКПП A6GF1" title="АКПП A6GF1">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП A6GF1</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Hyundai, Kia</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">85 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/A6MF1/A6MF1.jpg.webp" class="card-img-top" alt="АКПП A6MF1" title="АКПП A6MF1">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП A6MF1</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Hyundai, Kia</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">85 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/assets/img/shop/AB60/Extreme-Transmission-AB60-No2.jpg" class="card-img-top" alt="АКПП AB60" title="АКПП AB60">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП AB60</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Dodge, Isuzu, Toyota</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">150 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/assets/img/shop/AW55-51SN/AW55-51SN.jpg" class="card-img-top" alt="АКПП AW55-51SN" title="АКПП AW55-51SN">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП AW55-51SN</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Ford, Infiniti, Roewe, Samsung, Volvo</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">55 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/FNR5/fnr5-transmission-sale (1).jpg.webp" class="card-img-top" alt="АКПП FNR5" title="АКПП FNR5">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП FNR5</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: FAW, Ford, Mazda, Mercury</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">50 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/assets/img/shop/JF011/Hc129f8281a3d42f7a671901c0e68e718Q.png_960x960.jpg" class="card-img-top" alt="АКПП JF011" title="АКПП JF011">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП JF011</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Citroen, Dodge, Jeep, Mitsubishi, Nissan, Peugeot, Renault, Suzuki</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">от 80 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/RE5R05A/RE5R05A.jpg.webp" class="card-img-top" alt="АКПП RE5R05A" title="АКПП RE5R05A">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП RE5R05A</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Hyundai, Infiniti, Kia, Nissan</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">80 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div><div class="col-6 col-md-3 mb-4 d-flex align-items-stretch">
+<div class="card align-items-center">
+<div class="view overlay">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/img/shop/TF80/TF80.jpg.webp" class="card-img-top" alt="АКПП TF80" title="АКПП TF80">
+</div>
+<div class="card-body text-center">
+<div class="card-title">АКПП TF80</div>
+<p class="card-text text-muted">Устанавливается на следующие марки автомобилей: Alfa Romeo, Cadillac, Citroen, Fiat, Jaguar, Opel, Peugeot, Renault, Saab, Volvo</p>
+
+<div class="card-footer pb-0">
+<div class="price badge btn-warning mb-2">85 000 руб.</div>
+<button type="button" class="btn btn-outline-dark w-100" 
+data-toggle="modal" 
+data-target="#exampleModalShopCenter">
+Купить
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<div id="contacts">
+<div class="ymap-container" style="background: url(https://akppcenter.com/assets/img/map/yandex-map-msk.jpg) #fff no-repeat;background-size: cover;background-position: center center;">
+<div class="loader loader-default"></div>
+<div id="map-yandex"></div>
+</div> 
+
+<div class="container">
+<div class="row contacts-info justify-content-center shadow p-3 bg-white">
+<ul class="heder-bottom-infographic d-flex list-inline">
+<li class="d-none d-lg-block">
+<i class="fa fa-map-marker"></i>
+<div class="d-inline-block">
+<span class="info-first"><a href="mailto:akppcenter77@yandex.ru">akppcenter77@yandex.ru</a></span><br>
+<span class="info-second">Написать письмо</span>
+</div>
+</li>
+<li>
+<i class="fa fa-mobile"></i>
+<div class="d-inline-block">
+<span class="info-first"><a class="zphone" href="tel:+7 (499) 113-38-36">+7 (499) 113-38-36</a></span><br>
+<span class="info-second">Бесплатная консультация</span>
+</div>
+</li>
+<li class="d-none d-lg-block">
+<i class="fa fa-clock-o"></i>
+<div class="d-inline-block">
+<span class="info-first">Пн - Вс 9:00 - 21:00</span><br>
+<span class="info-second">Без выходных</span>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+
+
+<div id="car-brand-footer" class="service pt-4 pb-5 pr-2 pl-2">
+<div class="container">
+<div class="subcontainer">
+
+<div class="swiper mySwiper-brend">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<a href="remont-akpp-audi">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Audi_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-lexus">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Lexus_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-bmw">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/BMW_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-volvo">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Volvo_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-jeep">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Jeep_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-kia">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Kia_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-toyota">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Toyota_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-volkswagen">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/volkswagen_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-mazda">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Mazda_100x0_d92.png.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-citroen">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Citroen_100x0_d92.png.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-nissan">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Nissan_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-opel">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Opel_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-peugeot">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Peugeot_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-ssangyong">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/ssangyong_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-mitsubishi">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Mitsubishi_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-renault">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Renault_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-ford">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Ford_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-hyundai">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Hyundai_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-honda">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Honda_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-chevrolet">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/logo_Chevrolet_100x0_d92.png.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-mercedes">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Mercedes_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-chery">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Chery_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-haval">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/havall_logo_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-exeed">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/exeed-logo_100x0_d92.png.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-geely">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Geely_logo_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-skoda">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/skoda_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-changan">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Changan_SMALL_Logo_100x0_bf6.jpg.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-omoda">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Omoda_logo_100x0_d92.png.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-jaecoo">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Jaecoo_100x0_d92.png.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-gac">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/logo_GAC_100x0_d92.png.webp"
+ alt="">
+</a>
+</div>
+<div class="swiper-slide">
+<a href="remont-akpp-tank">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" data-src="/webp/assets/cache_image/assets/img/auto/Tank_BIG_logo_100x0_d92.png.webp"
+ alt="">
+</a>
+</div>
+ </div>
+</div>
+</div>
+</div>
+</div>
+
+</main>
+<footer id="footer" class="footer footer-dark pt-5">
+<div class="container">
+<div class="row mb-4 mt-4">
+<div class="col-md pr-5">
+<div class="mb-5">
+<p class="heading-4">АКПП-ЦЕНТР</p>
+<p>АКПП-ЦЕНТР - профильный сервис по ремонту коробок автомат. Недорого, быстро и с гарантией мы ремонтируем автоматические коробки передач уже более 10 лет!</p>
+<div class="d-none d-sm-block">
+<ul class="header-top-social d-flex list-inline">
+<li><a href="#"><i class="fa fa-facebook"></i></a></li>
+<li class="ml-4"><a href="#"><i class="fa fa-twitter"></i></a></li>
+<li class="ml-4"><a href="#"><i class="fa fa-linkedin"></i></a></li>
+<li class="ml-4"><a href="#"><i class="fa fa-pinterest-p"></i></a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-md">
+<div class="mb-5 footer-menu">
+<p class="heading-4">Меню</p>
+<ul class="list-unstyled"><li class="menu-item ion-ios-arrow-round-forward"><a href="/" >Главная</a></li><li class="menu-item ion-ios-arrow-round-forward"><a href="opredelit-akpp" >Определить АКПП</a></li><li class="menu-item ion-ios-arrow-round-forward"><a href="transmission" >Коробки передач</a></li><li class="menu-item ion-ios-arrow-round-forward"><a href="article" >Полезные статьи</a></li><li class="menu-item ion-ios-arrow-round-forward"><a href="kontaktyiold" >Контакты</a></li><li class="menu-item ion-ios-arrow-round-forward"><a href="uslugi/remont-variatorov-cvt" >Ремонт вариаторов</a></li><li class="menu-item ion-ios-arrow-round-forward"><a href="uslugi/remont-dsg" >Ремонт DSG</a></li><li class="menu-item ion-ios-arrow-round-forward"><a href="uslugi/remont-gidrobloka" >Ремонт гидроблока</a></li><li class="menu-item ion-ios-arrow-round-forward"><a href="uslugi/diagnostika-akpp" >Диагностика АКПП</a></li><li class="menu-item ion-ios-arrow-round-forward"><a href="uslugi/zamena-masla-v-akpp" >Замена масла в АКПП</a></li></ul>
+</div>
+</div>
+<div class="col-md-5">
+<div class="footer-widget mb-5">
+<a href="/article">
+<p class="heading-4">Полезные статьи</p>
+</a>
+<div class="short-news mb-2">
+<div class="row">
+<div class="col-3">
+<div class="view overlay rounded z-depth-1 mb-2">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" alt="АКПП КАТЕ FT703: почему готовая коробка так и не дошла до серии" data-src="/assets/cache_image/assets/img/article/december_2025/kate-ft703_190x0_bbc.png">
+<a aria-label="АКПП КАТЕ FT703: почему готовая коробка так и не дошла до серии"
+ href="article/kate-ft703-akpp">
+<div class="mask rgba-white-slight waves-effect waves-light"></div>
+</a>
+</div>
+</div>
+<div class="col-9">
+<div class="d-flex justify-content-between">
+<div class="col-11 pl-0 mb-lg-2">
+<a href="article/kate-ft703-akpp">
+АКПП КАТЕ FT703: почему готовая коробка так и не дошла до серии
+</a>
+<div class="meta pt-2 pb-2">
+<div class="icon-data">
+26.12.2025
+</div>
+</div>
+</div>
+<a aria-label="АКПП КАТЕ FT703: почему готовая коробка так и не дошла до серии"
+ href="article/kate-ft703-akpp">
+<i class="fa fa-angle-double-right"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="short-news mb-2">
+<div class="row">
+<div class="col-3">
+<div class="view overlay rounded z-depth-1 mb-2">
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAoMBgDTD2qgAAAAASUVORK5CYII=" alt="Масла низкой вязкости: как 0W-20 «разрушает» моторы - и когда это правда" data-src="/webp/assets/cache_image/assets/img/article/december_2025/image_1_190x0_bbc.png.webp">
+<a aria-label="Масла низкой вязкости: как 0W-20 «разрушает» моторы - и когда это правда"
+ href="article/maslo-0w20-nizkaya-vyazkost-razrushenie-motora">
+<div class="mask rgba-white-slight waves-effect waves-light"></div>
+</a>
+</div>
+</div>
+<div class="col-9">
+<div class="d-flex justify-content-between">
+<div class="col-11 pl-0 mb-lg-2">
+<a href="article/maslo-0w20-nizkaya-vyazkost-razrushenie-motora">
+Масла низкой вязкости: как 0W-20 «разрушает» моторы - и когда&#8230;
+</a>
+<div class="meta pt-2 pb-2">
+<div class="icon-data">
+17.12.2025
+</div>
+</div>
+</div>
+<a aria-label="Масла низкой вязкости: как 0W-20 «разрушает» моторы - и когда это правда"
+ href="article/maslo-0w20-nizkaya-vyazkost-razrushenie-motora">
+<i class="fa fa-angle-double-right"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="d-flex align-items-baseline show-all">
+<div class="col-6 col-md-4 text-truncate pl-0 mb-lg-2">
+<a href="/article">Показать все статьи</a>
+</div>
+<a aria-label="Показать все статьи" href="/article"><i class="fa fa-angle-double-right"></i></a>
+</div>
+</div>
+</div>
+</div>
+
+<div class="row">
+<div class="col-md-6">
+<p><span style="font-size: 10px;"><strong>Обратите внимание:</strong> представленные на данной странице сведения, включая стоимость услуг, сроки ремонта и условия гарантии, носят информационный характер и не являются публичной офертой, определяемой положениями статьи 437 ГК РФ. Точную стоимость и окончательные условия ремонта можно узнать после диагностики автомобиля и согласования работ с мастером-приёмщиком.</span></p>
+</div>
+<div class="col-md-6">
+<p><span><a href="https://akppcenter.com/">Ремонт коробок передач</a> - «АКПП-Центр» | Все права защищены © 2014 - 2025 <br> <a href="/privacy"><u>Политика обработки персональных данных</u></a></span></p>
+</div>
+</div>
+</div>
+
+<div class="m_fix-menu d-lg-none">
+<div class="hamburger">
+<div class="btn11" data-menu="11">
+<button type="button" id="mobile-nav-toggle"><i class="fa fa-bars"></i></button>
+</div>
+</div>
+<div> <a href="tel:+7 (499) 113-38-36" class="phone" aria-label="menu_phone"><i class="fa fa-phone"></i></a></div>
+<div> <a onclick="ym(66463885,'reachGoal','messengers'); _tmr.push({ type: 'reachGoal', id: 3491939, goal: 'messengers'});" href="https://api.whatsapp.com/send?phone=79956813841" class="whatsapp" aria-label="menu_whatsapp"><i class="fa fa-whatsapp"></i></a></div>
+</div>
+</footer>
+
+<div class="modal fade popupform" id="exampleModalCenter" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content d-flex flex-column">
+
+
+<div class="modal-header d-flex align-items-center">
+<div class="h4 font-weight-bold modal-title">ЗАПИСАТЬСЯ НА РЕМОНТ</div>
+<button type="button" class="close" data-dismiss="modal" aria-label="Закрыть">
+<span aria-hidden="true">&times;</span>
+</button>
+</div>
+
+
+<form action="sale-akpp" method="post" class="ajax_form" id="popupform" enctype="multipart/form-data">
+
+
+<div class="modal-body flex-grow-1">
+
+
+<div class="form-group">
+<input type="text" name="name-zv" value=""
+ class="input-gen-new"
+ placeholder="Как к вам обращаться?" required>
+<span class="error_name-zv"></span>
+</div>
+
+
+<div class="form-group">
+<input type="tel" name="phone-zv" value=""
+ class="input-gen-new" required>
+<span class="error_phone-zv"></span>
+</div>
+
+
+<div class="form-group select-wrapper">
+<select name="typeservices-zv" class="select-service" required>
+<option value="" disabled selected>Выберите услугу</option>
+<option>Ремонт АКПП</option>
+<option>Ремонт вариаторов CVT</option>
+<option>Ремонт DSG</option>
+<option>Ремонт коробки робот</option>
+<option>Ремонт гидроблока</option>
+<option>Диагностика АКПП</option>
+</select>
+<span class="error_typeservices-zv"></span>
+</div>
+
+
+
+
+<div class="form-group">
+<div class="g-recaptcha" data-sitekey="6LfyrakpAAAAALoe7yghuRHTRCPyf98u0oYwKMpf"></div>
+
+
+<span class="error_g-recaptcha-response error"></span>
+</div>
+
+
+<div class="form-group text-center mt-3 mb-3">
+<input type="hidden" name="consent" value="">
+
+<input type="hidden" name="utm_source" value="">
+<input type="hidden" name="utm_medium" value="">
+<input type="hidden" name="utm_campaign" value="">
+<input type="hidden" name="utm_content" value="">
+<input type="hidden" name="utm_term" value="">
+<input type="hidden" name="yclid" value="">
+
+<label class="custom-checkbox mb-0">
+<input type="checkbox"
+ name="consent"
+ value="1"
+ checked
+ class="">
+
+<div class="small mb-0">
+Я принимаю <a href="/privacy">Политику обработки персональных данных</a>
+и даю согласие на их обработку.
+</div>
+</label>
+<div class="text-danger"></div>
+</div>
+
+
+
+
+
+</div>
+
+
+<div class="modal-footer flex-column mt-auto pt-3">
+<button type="submit" class="btn w-100 mb-0">Узнать цену</button>
+
+<ul class="social_icon list-unstyled d-flex align-items-center mt-2 mb-0">
+<li class="mr-2">
+<a aria-label="Phone" href="tel:+7 (499) 113-38-36"><i class="fa fa-phone"></i></a>
+</li>
+<li>
+<a aria-label="WhatsApp" target="_blank" href="https://api.whatsapp.com/send?phone=79956813841">
+<i class="fa fa-whatsapp"></i>
+</a>
+</li>
+
+</ul>
+</div>
+
+
+<input type="hidden" name="af_action" value="9b6447d4aa76639226eb0b857c08cc28" />
+</form>
+</div>
+</div>
+</div>
+<div class="modal fade popupform" id="exampleModalShopCenter" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="modal-dialog modal-dialog-centered" role="document">
+<div class="modal-content d-flex flex-column">
+
+
+<div class="modal-header d-flex align-items-center">
+<div class="h4 font-weight-bold modal-title">ПРОДАЖА АКПП</div>
+<button type="button" class="close" data-dismiss="modal" aria-label="Закрыть">
+<span aria-hidden="true">&times;</span>
+</button>
+</div>
+
+
+<form action="sale-akpp" method="post" class="ajax_form" id="Form_Shop" enctype="multipart/form-data">
+
+
+<div class="modal-body flex-grow-1">
+
+
+<div class="form-group">
+<input type="text" name="auto-brand" value=""
+ class="form-control input-gen-new"
+ placeholder="Автомобиль: марка, модель и год выпуска?" required>
+<span class="error_auto-brand"></span>
+</div>
+
+
+<div class="form-group">
+<input type="text" name="vin" value=""
+ class="form-control input-gen-new"
+ placeholder="VIN номер автомобиля" required>
+<span class="error_vin"></span>
+</div>
+
+
+<div class="form-group">
+<input type="tel" name="phone-zv" value=""
+ class="form-control input-gen-new" required>
+<span class="error_phone-zv"></span>
+</div>
+
+
+<div class="form-group">
+<div class="g-recaptcha" data-sitekey="6LfyrakpAAAAALoe7yghuRHTRCPyf98u0oYwKMpf"></div>
+
+
+<span class="error_g-recaptcha-response error"></span>
+</div>
+
+
+<div class="form-group text-center mt-3 mb-3">
+<input type="hidden" name="consent" value="">
+
+<input type="hidden" name="utm_source" value="">
+<input type="hidden" name="utm_medium" value="">
+<input type="hidden" name="utm_campaign" value="">
+<input type="hidden" name="utm_content" value="">
+<input type="hidden" name="utm_term" value="">
+<input type="hidden" name="yclid" value="">
+
+<label class="custom-checkbox mb-0">
+<input type="checkbox"
+ name="consent"
+ value="1"
+ checked
+ class="">
+
+<div class="small mb-0">
+Я принимаю <a href="/privacy">Политику обработки персональных данных</a>
+и даю согласие на их обработку.
+</div>
+</label>
+
+<div class="text-danger"></div>
+</div>
+
+
+
+
+
+</div>
+
+
+<div class="modal-footer flex-column mt-auto pt-3">
+<button type="submit" class="btn w-100 mb-0">Узнать цену</button>
+
+<ul class="social_icon list-unstyled d-flex align-items-center mt-2 mb-0">
+<li class="mr-2">
+<a aria-label="Phone" href="tel:+7 (499) 113-38-36"><i class="fa fa-phone"></i></a>
+</li>
+<li>
+<a aria-label="WhatsApp" target="_blank" href="https://api.whatsapp.com/send?phone=79956813841">
+<i class="fa fa-whatsapp"></i>
+</a>
+</li>
+
+</ul>
+</div>
+
+
+<input type="hidden" name="af_action" value="c80f73206ecb2cb909b4cf90188cd66b" />
+</form>
+</div>
+</div>
+</div>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org/",
+"@type": "Product",
+"name": "Продажа АКПП",
+"image": "https://akppcenter.com/assets/img/slide/banner-2.2.jpg",
+"description": "Компания &laquo;АКПП-Центр&raquo; осуществляет продажу новых, восстановленных и контрактных АКПП в Москве по доступным ценам.",
+"brand": {
+"@type": "Brand",
+"name": "АКПП-Центр"
+},
+"aggregateRating": {
+"@type": "AggregateRating",
+"ratingValue": "5.0",
+"reviewCount": "313",
+"bestRating": "5",
+"worstRating": "1"
+},
+"offers": {
+"@type": "AggregateOffer",
+"url": "https://akppcenter.com/sale-akpp",
+"priceCurrency": "RUB",
+"lowPrice": "2000",
+"highPrice": "150000",
+"offerCount": "1",
+"availability": "https://schema.org/InStock",
+"seller": {
+"@type": "Organization", 
+"name": "АКПП-Центр",
+"telephone": "+7 (499) 113-38-36",
+"url": "https://akppcenter.com/",
+"image": "https://akppcenter.com/assets/img/slide/banner-2.2.jpg"
+}
+}
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap-v4-rtl@4.6.2-1/dist/js/bootstrap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/datatables.net@1.13.8/js/jquery.dataTables.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/superfish@1.7.10/dist/js/superfish.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11.0.5/swiper-bundle.min.js"></script>
+<script src="/assets/js/intlTelInput.min.js"></script>
+
+
+
+<script>
+//Ymap start
+var spinner = $('.ymap-container').children('.loader');
+var check_if_load = 0;
+
+
+ function init() {
+var cityCenters = {
+'Екатеринбург': [56.838926, 60.605702],
+'Казань': [55.796391, 49.108891],
+'Краснодар': [45.035470, 38.975313],
+'Минск': [53.900601, 27.558972],
+'Москва': [55.755814, 37.617635],
+'Нижний-Новгород': [56.326887, 44.005986],
+'Ржев': [56.262817, 34.328862],
+'Уфа': [54.734970, 55.958209],
+'Саратов': [51.540109, 46.017019],
+'Сочи': [43.585472, 39.723098],
+'Самара': [53.195873, 50.100193],
+'Санкт-Петербург': [59.934280, 30.335099],
+'Тверь': [56.858360, 35.900566],
+'Химки': [55.888749, 37.430391],
+'Челябинск': [55.159902, 61.402554]
+};
+
+var selectedCity = 'Москва'; // Получаем город из параметра
+
+// Если город найден в списке, используем его координаты, иначе используем координаты по умолчанию
+var center = cityCenters[selectedCity] || [55.730138, 37.594238];
+
+var myMapTemp = new ymaps.Map("map-yandex", {
+center: center,
+zoom: 10,
+controls: ['zoomControl', 'fullscreenControl']
+});
+
+myMapTemp.geoObjects
+
+.add(new ymaps.Placemark([
+ 55.461861, 
+ 37.550739
+
+], {
+balloonContent: 'Проезд Авиаторов, 10А, Подольск'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.660272, 
+ 37.539850
+
+], {
+balloonContent: 'Старокалужское шоссе, 65, Москва'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.775267, 
+ 37.745690
+
+], {
+balloonContent: '1-я улица Измайловского Зверинца, 8, Москва'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.769636, 
+ 37.822487
+
+], {
+balloonContent: 'Свободный проспект, 1к1с2, Москва'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.719632, 
+ 37.387729
+
+], {
+balloonContent: 'Барвихинская улица, 16к3, Москва'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.776851, 
+ 37.693660
+
+], {
+balloonContent: 'Москва, Большая Почтовая улица, 39с1'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.859812, 
+ 37.543830
+
+], {
+balloonContent: 'Ильменский проезд, 15с7, Москва'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.939413, 
+ 37.780203
+
+], {
+balloonContent: 'Мытищи, Силикатная улица, 36Б'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.766862, 
+ 37.527001
+
+], {
+balloonContent: '1-я Магистральная улица, 13с7'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.759119, 
+ 37.531525
+
+], {
+balloonContent: 'Ермакова Роща 7А стр 1'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.829588, 
+ 37.328144
+
+], {
+balloonContent: 'Пионерская улица, 19А'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}))
+.add(new ymaps.Placemark([
+ 55.683159, 
+ 37.660390
+
+], {
+balloonContent: 'проспект Андропова, 22, Москва'
+}, {
+preset: 'islands#orangeRepairShopIcon'
+}));
+
+// Получаем первый экземпляр коллекции слоев, потом первый слой коллекции
+var layer = myMapTemp.layers.get(0).get(0);
+
+// Решение по callback-у для определения полной загрузки карты
+waitForTilesLoad(layer).then(function () {
+// Скрываем
+spinner.removeClass('is-active');
+});
+}
+
+
+
+
+function waitForTilesLoad(layer) {
+return new ymaps.vow.Promise(function (resolve, reject) {
+var tc = getTileContainer(layer),
+readyAll = true;
+tc.tiles.each(function (tile, number) {
+if (!tile.isReady()) {
+readyAll = false;
+}
+});
+if (readyAll) {
+resolve();
+} else {
+tc.events.once("ready", function () {
+resolve();
+});
+}
+});
+}
+
+function getTileContainer(layer) {
+for (var k in layer) {
+if (layer.hasOwnProperty(k)) {
+if (
+layer[k] instanceof ymaps.layer.tileContainer.CanvasContainer ||
+layer[k] instanceof ymaps.layer.tileContainer.DomContainer
+) {
+return layer[k];
+}
+}
+}
+return null;
+}
+
+function loadScript(url, callback) {
+
+var script = document.createElement("script");
+
+if (script.readyState) { //IE
+script.onreadystatechange = function () {
+if (script.readyState == "loaded" ||
+script.readyState == "complete") {
+script.onreadystatechange = null;
+callback();
+}
+};
+} else { //Другие браузеры
+script.onload = function () {
+callback();
+};
+}
+
+script.src = url;
+document.getElementsByTagName("head")[0].appendChild(script);
+}
+
+var ymap = function () {
+$('.ymap-container').mouseenter(function () {
+if (check_if_load == 0) {
+check_if_load = 1;
+
+spinner.addClass('is-active');
+
+loadScript("https://api-maps.yandex.ru/2.1/?lang=ru_RU&amp;loadByRequire=1", function () {
+ymaps.load(init);
+});
+
+}
+});
+}
+
+$(function () {
+
+//Map Yandex
+ymap();
+
+});
+</script>
+
+
+<script>
+(function () {
+'use strict';
+
+/* ===================== Helpers ===================== */
+function onDOMReady(fn) {
+if (document.readyState === 'loading') {
+document.addEventListener('DOMContentLoaded', fn, { once: true });
+} else {
+fn();
+}
+}
+
+/* ===================== jQuery блок ===================== */
+if (window.jQuery) {
+window.jQuery(function ($) {
+
+/* ------- Добавление таблицы на страницу "определить АКПП" ------- */
+if ($.fn && $.fn.DataTable) {
+var hasAnyDT = false;
+
+if ($('#dtBasicExample').length) {
+$('#dtBasicExample').DataTable();
+hasAnyDT = true;
+}
+
+if ($('#dtAjaxAkpp').length) {
+$('#dtAjaxAkpp').DataTable({
+ajax: '/akpp_table_data.txt'
+});
+hasAnyDT = true;
+}
+
+if (hasAnyDT) {
+$('.dataTables_length').addClass('bs-select');
+}
+}
+
+/* ------- Блок скрыть/показать бренды авто на главной ------- */
+$(document).on('click', '.content_toggle', function (e) {
+e.preventDefault();
+$('.content_block').toggleClass('hide');
+$('.content_toggle').toggleClass('hide'); // как в исходнике: переключает все .content_toggle
+});
+
+$(document).on('click', '.content_toggle_brend', function (e) {
+e.preventDefault();
+$('.content_block_brend').toggleClass('hide');
+$('.content_toggle_brend').toggleClass('hide');
+});
+
+/* ------- Validation FOS ------- */
+$(document).on('af_complete', function (event, response) {
+if (!response || !response.form) return;
+
+const elForm = $(response.form);
+elForm.find('.is-invalid').removeClass('is-invalid');
+
+if (!response.data) return;
+for (let key in response.data) {
+const elInput = elForm.find(`[name=${key}]`);
+elInput.addClass('is-invalid');
+elInput.next('.invalid-feedback').text($(response.data[key]).text());
+}
+});
+
+/* ------- AjaxForm успех (jQuery) ------- */
+$(document).on('af_complete', function (event, response) {
+if (!response || !response.form) return;
+
+var $form= $(response.form);
+var formId = $form.attr('id');
+
+var successMessage =
+'<div class="alert p-4 m-0 text-center" style="height:100%; display:flex; flex-direction:column; justify-content:center; align-items:center;">' +
+'<p><i style="font-size:4em;color:#4CAF50;" class="fa fa-check-square-o" aria-hidden="true"></i></p>' +
+'<p class="h4 mt-3">Спасибо!</p>' +
+'<p>Ваши ответы отправлены мастеру.<br>Мы свяжемся с вами в ближайшее время для консультации.</p>' +
+'</div>';
+
+if (response.success && (formId === 'NewQuizForm' || formId === 'Calculator' || formId === 'Calculator_oil')) {
+var $cardBody = $form.closest('.quiz-card-body, .calc-card-body');
+if ($cardBody.length) {
+$cardBody.html(successMessage);
+
+var $scrollContainer = $form.closest('.modal-quiz-content, .calc-card');
+if ($scrollContainer.length) {
+$scrollContainer.animate({ scrollTop: 0 }, 'slow');
+}
+}
+} else if (response.success && (formId === 'popupform' || formId === 'Form_Shop')) {
+var $modalBody = $form.find('.ajax_form');
+if ($modalBody.length === 0) {
+$modalBody = $form.closest('.modal').find('.ajax_form');
+}
+if ($modalBody.length) {
+$modalBody.html(successMessage);
+}
+}
+});
+
+/* ------- Smooth scrolling ------- */
+$(document).on('click', '.single-post div > a, .single-post-gearboxes div > a', function (event) {
+let hash = ($(this).attr('href') || '').split('#')[1];
+if (!hash) return;
+
+hash = '#' + hash;
+var $target = $(hash);
+if (!$target.length) return;
+
+event.preventDefault();
+$('html, body').animate({ scrollTop: $target.offset().top }, 800, function () {
+window.location.hash = hash;
+});
+});
+
+/* ------- Superfish nav menu js ------- */
+if ($.fn && $.fn.superfish && $('.nav-menu').length) {
+$('.nav-menu').superfish({
+animation: { opacity: 'show' },
+speed: 400
+});
+}
+
+/* ------- Mobile Nav js ------- */
+if ($('#nav-menu-container').length > 0) {
+var $mobile_nav = $('#nav-menu-container').clone().prop({ id: 'mobile-nav' });
+$mobile_nav.find('> ul').attr({ 'class': '', 'id': '' });
+$('body').append($mobile_nav);
+
+$('#topmenu').prepend('<button type="button" id="mobile-nav-toggle"><i class="fa fa-bars"></i></button>');
+$('#topmenu').append('<div id="mobile-body-overly"></div>');
+$('#mobile-nav').find('.menu-has-children').prepend('<i class="fa fa-chevron-down"></i>');
+
+$(document).on('click', '.menu-has-children i', function () {
+$(this).next().toggleClass('menu-item-active');
+$(this).nextAll('ul').eq(0).slideToggle();
+$(this).toggleClass('fa fa-chevron-up fa fa-chevron-down');
+});
+
+$(document).on('click', '#mobile-nav-toggle', function () {
+$('body').toggleClass('mobile-nav-active');
+$('#mobile-nav-toggle i').toggleClass('fa fa-times fa fa-bars');
+$('#mobile-body-overly').toggle();
+});
+
+$(document).on('click', function (e) {
+var container = $('#mobile-nav, #mobile-nav-toggle');
+if (!container.is(e.target) && container.has(e.target).length === 0) {
+if ($('body').hasClass('mobile-nav-active')) {
+$('body').removeClass('mobile-nav-active');
+$('#mobile-nav-toggle i').toggleClass('fa fa-times fa fa-bars');
+$('#mobile-body-overly').fadeOut();
+}
+}
+});
+} else if ($('#mobile-nav, #mobile-nav-toggle').length) {
+$('#mobile-nav, #mobile-nav-toggle').hide();
+}
+
+/* ------- Header Scroll Class js ------- */
+$(window).on('scroll', function () {
+if ($(this).scrollTop() > 50) $('.m_fix-menu').addClass('header-scrolled');
+else $('.m_fix-menu').removeClass('header-scrolled');
+});
+
+/* ------- Delete a section link in the menu ------- */
+$('.nav-menu > .menu-has-children > a').attr('href', '#').on('click', function () {
+return false;
+});
+
+$('#mobile-nav > ul > .menu-has-children > a').attr('href', '#').on('click', function () {
+$(this).parent().find('.fa').first().trigger('click');
+return false;
+});
+
+});
+}
+
+/* ===================== Vanilla DOM-ready блок ===================== */
+onDOMReady(function () {
+
+/* ---------------- Swiper init ---------------- */
+if (window.Swiper) {
+if (document.querySelector('.mySwiper-auto')) {
+new Swiper('.mySwiper-auto', {
+freeMode: true,
+navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+pagination: { el: '.mySwiper-auto .swiper-pagination', clickable: true },
+breakpoints: {
+0:{ slidesPerView: 2.2, spaceBetween: 10 },
+480:{ slidesPerView: 2.5, spaceBetween: 15 },
+640:{ slidesPerView: 3, spaceBetween: 20 },
+768:{ slidesPerView: 4, spaceBetween: 20 },
+1024: { slidesPerView: 5, spaceBetween: 20 }
+}
+});
+}
+
+if (document.querySelector('.mySwiper-brend')) {
+new Swiper('.mySwiper-brend', {
+slidesPerView: 5,
+spaceBetween: 20,
+freeMode: true,
+breakpoints: {
+640:{ slidesPerView: 7,spaceBetween: 30 },
+768:{ slidesPerView: 8,spaceBetween: 30 },
+1024: { slidesPerView: 12, spaceBetween: 30 }
+}
+});
+}
+
+if (document.querySelector('.SwiperblogListWorks')) {
+new Swiper('.SwiperblogListWorks', {
+pagination: { el: '.SwiperblogListWorks .swiper-pagination', clickable: true }
+});
+}
+}
+
+/* ---------------- intl-tel-input init (без клика) ---------------- */
+if (window.intlTelInput) {
+var geoPromise = null;
+
+function geoIpLookup(cb) {
+if (!geoPromise) {
+geoPromise = fetch('https://ipapi.co/json')
+.then(function (r) { return r.json(); })
+.then(function (d) {
+var code = (d && d.country_code) ? String(d.country_code).toLowerCase() : 'ru';
+return code;
+})
+.catch(function () { return 'ru'; });
+}
+geoPromise.then(function (code) { cb(code); });
+}
+
+document.querySelectorAll('input[type="tel"]').forEach(function (input) {
+if (input.dataset.itiInit) return;
+input.dataset.itiInit = '1';
+
+window.intlTelInput(input, {
+initialCountry: 'auto',
+geoIpLookup: geoIpLookup,
+utilsScript: '/assets/js/utils.js'
+});
+});
+}
+
+});
+
+/* ===================== Копирайт при копировании ===================== */
+function addLink() {
+var body_element = document.getElementsByTagName('body')[0];
+var selection = window.getSelection && window.getSelection();
+if (!selection) return;
+
+var pagelink = "<br /><br /> Источник: <a href='" + document.location.href + "'>" + document.location.href + '</a><br />';
+var copytext = selection + pagelink;
+
+var newdiv = document.createElement('div');
+newdiv.style.position = 'absolute';
+newdiv.style.left = '-99999px';
+body_element.appendChild(newdiv);
+newdiv.innerHTML = copytext;
+
+selection.selectAllChildren(newdiv);
+window.setTimeout(function () {
+body_element.removeChild(newdiv);
+}, 0);
+}
+document.addEventListener('copy', addLink);
+
+/* ===================== LeadBack + Top.Mail.Ru + Yandex.Metrika ===================== */
+(function () {
+function loadCounters() {
+if (window.__countersLoaded) return;
+window.__countersLoaded = true;
+
+/* -------- LeadBack -------- */
+window._emv = window._emv || [];
+window._emv['campaign'] = 'c1351b04bf9a22b7c788988c';
+
+(function () {
+var em = document.createElement('script'); em.type = 'text/javascript'; em.async = true;
+em.src = (document.location.protocol === 'https:' ? 'https://' : 'http://') + 'leadback.ru/js/leadback.js';
+var s = document.getElementsByTagName('script')[0];
+if (s && s.parentNode) s.parentNode.insertBefore(em, s);
+else document.head.appendChild(em);
+})();
+
+/* -------- Top.Mail.Ru -------- */
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({ id: '3491939', type: 'pageView', start: (new Date()).getTime() });
+(function (d, w, id) {
+if (d.getElementById(id)) return;
+var ts = d.createElement('script'); ts.type = 'text/javascript'; ts.async = true; ts.id = id;
+ts.src = 'https://top-fwz1.mail.ru/js/code.js';
+var s = d.getElementsByTagName('script')[0];
+if (s && s.parentNode) s.parentNode.insertBefore(ts, s);
+else d.head.appendChild(ts);
+})(document, window, 'tmr-code');
+
+/* -------- Yandex.Metrika -------- */
+(function (m, e, t, r, i, k, a) {
+m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+m[i].l = 1 * new Date();
+for (var j = 0; j < document.scripts.length; j++) {
+if (document.scripts[j].src === r) return;
+}
+k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a);
+})(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
+
+ym(66463885, 'init', { webvisor: true, clickmap: true, accurateTrackBounce: true, trackLinks: true });
+}
+
+window.addEventListener('load', function () {
+setTimeout(loadCounters, 1500);
+}, { once: true });
+})();
+
+})();
+</script>
+<script src="/assets/components/seodomains/js/web/default.js"></script>
+<script src="/assets/components/ajaxform/js/default.js"></script>
+<script type="text/javascript">AjaxForm.initialize({"assetsUrl":"\/assets\/components\/ajaxform\/","actionUrl":"\/assets\/components\/ajaxform\/action.php","closeMessage":"\u0437\u0430\u043a\u0440\u044b\u0442\u044c \u0432\u0441\u0435","formSelector":"form.ajax_form","pageId":352});</script>
+<script>!function(n){"function"==typeof define&&define.amd?define(["jquery"],n):"object"==typeof module&&module.exports?module.exports=function(e,t){return void 0===t&&(t="undefined"!=typeof window?require("jquery"):require("jquery")(e)),n(t),t}:n(jQuery)}(function(s){"use strict";var c=s(window),i=c.width(),o=c.height();c.on("resize",function(){i=c.width(),o=c.height()}),s.fn.lazyload=function(e){var t,i=this,o={threshold:0,failure_limit:0,event:"scroll",container:window,skip_invisible:!1,appear:null,load:null,allowIntersectionMode:!0,placeholder:"data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",pageXOffset:!1,pageYOffset:!1};e&&s.extend(o,e);var r,a=o.allowIntersectionMode&&"IntersectionObserver"in window&&0===o.event.indexOf("scroll");function f(e){var t=e.tagName.toLowerCase(),n=e.getAttribute("data-src");"img"===t?(e.src=n,e.getAttribute("data-srcset")&&(e.srcset=e.getAttribute("data-srcset"))):"iframe"===t?e.src=n:e.backgroundImage="url("+n+")"}function n(){o.pageYOffset=window.pageYOffset,o.pageXOffset=window.pageXOffset;var t=0;i.each(function(){var e=s(this);if((!o.skip_invisible||e.is(":visible"))&&!s.abovethetop(this,o)&&!s.leftofbegin(this,o))if(s.belowthefold(this,o)||s.rightoffold(this,o)){if(++t>o.failure_limit)return!1}else e.trigger("appear"),t=0})}return a?(e={},o.container!==window&&(e.root=void 0===o.container[0]?o.container:o.container[0]),r=new IntersectionObserver(function(e){[].forEach.call(e,function(e){!1!==e.isIntersecting&&(f(e.target),r.unobserve(e.target))})},e)):t=void 0===o.container||o.container===window?c:s(o.container),0!==o.event.indexOf("scroll")||a||t.on(o.event,n),this.each(function(){var e,n=this;n.loaded=!1,null===n.getAttribute("src")&&"IMG"===n.tagName&&(n.src=o.placeholder),a?r.observe(n):((e=s(n)).one("appear",function(){var e,t;this.loaded||(o.appear&&(t=i.length,o.appear.call(n,t,o)),f(n),n.loaded=!0,e=s.grep(i,function(e){return!e.loaded}),i=s(e),o.load&&(t=i.length,o.load.call(n,t,o)))}),0!==o.event.indexOf("scroll")&&n.addEventListener(o.event,function(){n.loaded||e.trigger("appear")}))}),a||(window.addEventListener("resize",function(){n()}),/(?:iphone|ipod|ipad).*os 5/gi.test(navigator.appVersion)&&c.on("pageshow",function(e){e.originalEvent&&e.originalEvent.persisted&&i.each(function(){s(this).trigger("appear")})}),s(function(){n()})),this},s.belowthefold=function(e,t){var n=void 0===t.container||t.container===window?o+t.pageYOffset:s(t.container).offset().top+s(t.container).height();return n<=s(e).offset().top-t.threshold},s.rightoffold=function(e,t){var n=void 0===t.container||t.container===window?i+t.pageXOffset:s(t.container).offset().left+s(t.container).width();return n<=s(e).offset().left-t.threshold},s.abovethetop=function(e,t){var n=void 0===t.container||t.container===window?t.pageYOffset:s(t.container).offset().top;return n>=s(e).offset().top+t.threshold+e.clientHeight},s.leftofbegin=function(e,t){var n=void 0===t.container||t.container===window?t.pageXOffset:s(t.container).offset().left;return n>=s(e).offset().left+t.threshold+e.clientWidth}});</script>
+<script>
+$('[data-src]').lazyload();
+</script><script>
+var isReCaptchaInit = false;
+function reCaptchaOnFocus() {
+console.log("ReCAPTCHA init");
+
+if (!isReCaptchaInit) {
+var head = document.getElementsByTagName('head')[0];
+var script = document.createElement('script');
+script.type = 'text/javascript';
+script.src = 'https://www.google.com/recaptcha/api.js?hl=ru';
+head.appendChild(script);
+isReCaptchaInit = true;
+}
+
+// Удаляем обработчик события, чтобы избежать повторного срабатывания
+document.removeEventListener('focusin', onFormFocus);
+}
+
+function onFormFocus(event) {
+if (event.target.form) {
+reCaptchaOnFocus();
+}
+}
+
+// Добавляем обработчик события focusin на уровне документа
+document.addEventListener('focusin', onFormFocus);
+</script></body>
+
+</html>
